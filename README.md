@@ -10,7 +10,7 @@ and daily physical activity.
 Candy Hill, arcade, canteen and lane runner. Buttons, subtitles and cards stay as
 a flat layer on top so they are always easy to read.
 
-**Play it online:** https://healthy-hero-adventure.vercel.app (Cloudflare Pages, free plan).
+**Play it online:** https://healthy-hero-adventure.vercel.app.
 The online copy is made from the `healthy-hero-web` folder, which holds only `index.html`,
 `css`, `js` and `assets`. A change made here is not online until that folder is updated and
 uploaded again. Progress is saved in each player's own browser.

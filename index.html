@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="theme-color" content="#1d3a44">
+  <meta name="description" content="Healthy Hero Adventure - an interactive e-learning game for children aged 7 to 9 about healthy eating, the Malaysian Healthy Plate (Suku-Suku Separuh) and daily physical activity.">
+  <title>Healthy Hero Adventure</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%23FFC93C'/%3E%3Cpath d='M50 16l10 21 23 3-17 16 4 23-20-11-20 11 4-23-17-16 23-3z' fill='%23fff' stroke='%231d3a44' stroke-width='5' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Lilita+One&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=71">
+</head>
+<body>
+  <div id="rotate-hint"><div class="rh-phone"></div><b>Please turn your device sideways</b><small>Sila pusingkan peranti anda &middot; 请把设备横过来</small></div>
+  <div id="stage">
+    <div id="scene" class="scene"></div>
+    <div id="fx"></div>
+    <div id="iris" class="closed"></div>
+    <div id="topbar">
+      <div class="group"><button id="btn-home" class="icon-btn" aria-label="Map" title="Map"></button></div>
+      <div class="group">
+        <button id="btn-lang" class="icon-btn lang-btn" aria-label="Language" title="Language / Bahasa / 语言"></button>
+        <button id="btn-music" class="icon-btn" aria-label="Music on or off" title="Music"></button>
+        <button id="btn-cc" class="icon-btn cc-btn" aria-label="Captions on or off" title="Captions"></button>
+        <button id="btn-full" class="icon-btn" aria-label="Full screen" title="Full screen"></button>
+      </div>
+    </div>
+    <div id="subtitle" class="hidden">
+      <div class="face"></div>
+      <button class="icon-btn" aria-label="Hear it again" title="Hear it again"></button>
+      <div class="text"></div>
+    </div>
+  </div>
+
+  <script src="js/lib/three.min.js?v=9"></script>
+  <script src="js/content.js?v=71"></script>
+  <script src="js/lang.js?v=71"></script>
+  <script src="js/art.js?v=71"></script>
+  <script src="js/world3d.js?v=71"></script>
+  <script src="js/sets3d.js?v=71"></script>
+  <script src="js/sarawak3d.js?v=71"></script>
+  <script src="js/places3d.js?v=71"></script>
+  <script src="js/food3d.js?v=71"></script>
+  <script src="js/lipsync.js?v=71"></script>
+  <script src="js/music-data.js?v=9"></script>
+  <script src="js/audio.js?v=71"></script>
+  <script src="js/game.js?v=71"></script>
+</body>
+</html>
